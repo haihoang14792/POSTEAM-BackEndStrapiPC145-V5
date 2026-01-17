@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "stores",
+  "info": {
+    "singularName": "store",
+    "pluralName": "stores",
+    "displayName": "Store",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "StoreID": {
+      "type": "string"
+    },
+    "ListJob": {
+      "type": "string"
+    },
+    "DescriptionJob": {
+      "type": "string"
+    },
+    "DateJob": {
+      "type": "date"
+    },
+    "Note": {
+      "type": "string"
+    },
+    "StatusJob": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "Person": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

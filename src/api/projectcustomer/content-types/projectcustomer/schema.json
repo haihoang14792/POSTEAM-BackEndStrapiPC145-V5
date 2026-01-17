@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "projectcustomers",
+  "info": {
+    "singularName": "projectcustomer",
+    "pluralName": "projectcustomers",
+    "displayName": "projectcustomer"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Project": {
+      "type": "string"
+    },
+    "detailProject": {
+      "type": "string"
+    },
+    "imgProject": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": true
+    }
+  }
+}

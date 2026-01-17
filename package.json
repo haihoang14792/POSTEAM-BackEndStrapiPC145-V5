@@ -1,0 +1,38 @@
+{
+  "name": "my-project-mysql",
+  "private": true,
+  "version": "1.0.1",
+  "description": "A Strapi application",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi",
+    "deploy": "strapi deploy"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.33.3",
+    "@strapi/plugin-users-permissions": "5.33.3",
+    "@strapi/provider-email-nodemailer": "^5.23.1",
+    "@strapi/strapi": "5.33.3",
+    "@swc/core": "^1.7.22",
+    "googleapis": "^170.0.0",
+    "mysql2": "^3.11.0",
+    "nodemailer": "^7.0.6",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "author": {
+    "name": "A Strapi developer"
+  },
+  "strapi": {
+    "uuid": "46994e1e-cb4a-408b-b24c-d22e937fd1b7"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=20.x.x",
+    "npm": ">=6.0.0"
+  },
+  "license": "MIT"
+}

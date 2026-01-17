@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "devices_forms",
+  "info": {
+    "singularName": "devices-form",
+    "pluralName": "devices-forms",
+    "displayName": "DevicesForm",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Ticket": {
+      "type": "string"
+    },
+    "Customer": {
+      "type": "string"
+    },
+    "Store": {
+      "type": "string"
+    },
+    "Person": {
+      "type": "string"
+    },
+    "Status": {
+      "type": "string"
+    },
+    "Address": {
+      "type": "string"
+    },
+    "Votes": {
+      "type": "string"
+    }
+  }
+}

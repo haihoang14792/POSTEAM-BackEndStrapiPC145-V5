@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "device_detail_handovers",
+  "info": {
+    "singularName": "device-detail-handover",
+    "pluralName": "device-detail-handovers",
+    "displayName": "DeviceDetailHandover",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Customer": {
+      "type": "string"
+    },
+    "DeliveryDate": {
+      "type": "date"
+    },
+    "DeviceName": {
+      "type": "string"
+    },
+    "BrandName": {
+      "type": "string"
+    },
+    "Model": {
+      "type": "string"
+    },
+    "SerialNumber": {
+      "type": "string"
+    },
+    "Store": {
+      "type": "string"
+    },
+    "Location": {
+      "type": "string"
+    },
+    "Status": {
+      "type": "string"
+    },
+    "Note": {
+      "type": "text"
+    },
+    "Votes": {
+      "type": "string"
+    },
+    "DeviceStatus": {
+      "type": "string"
+    }
+  }
+}

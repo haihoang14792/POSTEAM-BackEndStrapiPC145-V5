@@ -1,0 +1,156 @@
+{
+  "kind": "collectionType",
+  "collectionName": "up_users",
+  "info": {
+    "name": "user",
+    "description": "",
+    "singularName": "user",
+    "pluralName": "users",
+    "displayName": "User"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "username": {
+      "type": "string",
+      "minLength": 3,
+      "unique": true,
+      "configurable": false,
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "minLength": 6,
+      "configurable": false,
+      "required": true
+    },
+    "provider": {
+      "type": "string",
+      "configurable": false
+    },
+    "password": {
+      "type": "password",
+      "minLength": 6,
+      "configurable": false,
+      "private": true,
+      "searchable": false
+    },
+    "resetPasswordToken": {
+      "type": "string",
+      "configurable": false,
+      "private": true,
+      "searchable": false
+    },
+    "confirmationToken": {
+      "type": "string",
+      "configurable": false,
+      "private": true,
+      "searchable": false
+    },
+    "role": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.role",
+      "inversedBy": "users",
+      "configurable": false
+    },
+    "confirmed": {
+      "type": "boolean",
+      "default": true
+    },
+    "blocked": {
+      "type": "boolean",
+      "default": false
+    },
+    "Name": {
+      "type": "string"
+    },
+    "Position": {
+      "type": "string"
+    },
+    "Department": {
+      "type": "string"
+    },
+    "qr_code_url": {
+      "type": "string"
+    },
+    "DHGPosition": {
+      "type": "string"
+    },
+    "startingdate": {
+      "type": "date"
+    },
+    "Phone": {
+      "type": "string"
+    },
+    "IDuser": {
+      "type": "string"
+    },
+    "Status": {
+      "type": "string"
+    },
+    "EmailDHG": {
+      "type": "email"
+    },
+    "Exportlist": {
+      "type": "boolean",
+      "default": false
+    },
+    "Purchase": {
+      "type": "boolean"
+    },
+    "Invoice": {
+      "type": "boolean",
+      "default": false
+    },
+    "ReadPOS": {
+      "type": "boolean",
+      "default": false
+    },
+    "Exportlister": {
+      "type": "boolean",
+      "default": false
+    },
+    "Purchaseer": {
+      "type": "boolean",
+      "default": false
+    },
+    "Invoiceer": {
+      "type": "boolean",
+      "default": false
+    },
+    "WritePOS": {
+      "type": "boolean",
+      "default": false
+    },
+    "Admin": {
+      "type": "boolean",
+      "default": false
+    },
+    "Leader": {
+      "type": "boolean",
+      "default": false
+    },
+    "Warehouse": {
+      "type": "boolean",
+      "default": false
+    },
+    "Devicelist": {
+      "type": "boolean",
+      "default": false
+    },
+    "Receivelist": {
+      "type": "boolean",
+      "default": false
+    },
+    "ReadWarehouse": {
+      "type": "boolean",
+      "default": false
+    },
+    "Receivelistkho": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

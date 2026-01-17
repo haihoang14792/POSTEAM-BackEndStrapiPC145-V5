@@ -1,0 +1,75 @@
+{
+  "kind": "collectionType",
+  "collectionName": "customerlists",
+  "info": {
+    "singularName": "customerlist",
+    "pluralName": "customerlists",
+    "displayName": "Customerlist",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Customer": {
+      "type": "enumeration",
+      "enum": [
+        "Family Mart",
+        "Kohnan",
+        "Sukiya",
+        "Colowide",
+        "FMV OFFICE",
+        "Kohnan OFFICE",
+        "Sukiya OFFICE",
+        "Phúc Long",
+        "Phúc Long OFFICE",
+        "Ministop OFFICE",
+        "Retail"
+      ],
+      "required": true
+    },
+    "StoreID": {
+      "type": "string",
+      "required": true
+    },
+    "Address": {
+      "type": "string",
+      "required": true
+    },
+    "Open": {
+      "type": "date"
+    },
+    "Close": {
+      "type": "date"
+    },
+    "Phone": {
+      "type": "string"
+    },
+    "Status": {
+      "type": "boolean",
+      "default": true
+    },
+    "device_service": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::device-service.device-service"
+    },
+    "Area": {
+      "type": "string"
+    },
+    "CompanyName": {
+      "type": "string",
+      "required": true
+    },
+    "TaxCode": {
+      "type": "string"
+    },
+    "StoreName": {
+      "type": "string"
+    },
+    "AddressOFF": {
+      "type": "string"
+    }
+  }
+}

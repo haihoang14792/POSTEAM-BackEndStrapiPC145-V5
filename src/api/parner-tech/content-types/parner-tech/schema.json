@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "parner_teches",
+  "info": {
+    "singularName": "parner-tech",
+    "pluralName": "parner-teches",
+    "displayName": "ParnerTech"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "NameDevice": {
+      "type": "string"
+    },
+    "Model": {
+      "type": "string"
+    }
+  }
+}

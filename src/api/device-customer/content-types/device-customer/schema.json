@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "device_customers",
+  "info": {
+    "singularName": "device-customer",
+    "pluralName": "device-customers",
+    "displayName": "DeviceCustomer",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Location": {
+      "type": "string"
+    },
+    "Item": {
+      "type": "string"
+    },
+    "Model": {
+      "type": "string"
+    },
+    "Qty": {
+      "type": "integer"
+    },
+    "SerialNumber": {
+      "type": "string"
+    },
+    "Status": {
+      "type": "boolean"
+    },
+    "StoreID": {
+      "type": "string"
+    }
+  }
+}

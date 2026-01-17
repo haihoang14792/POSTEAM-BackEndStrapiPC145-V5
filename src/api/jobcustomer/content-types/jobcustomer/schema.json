@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "jobcustomers",
+  "info": {
+    "singularName": "jobcustomer",
+    "pluralName": "jobcustomers",
+    "displayName": "jobcustomer",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Ticket": {
+      "type": "string"
+    },
+    "StoreID": {
+      "type": "string"
+    },
+    "ListJob": {
+      "type": "text"
+    }
+  }
+}

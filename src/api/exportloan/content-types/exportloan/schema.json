@@ -1,0 +1,56 @@
+{
+  "kind": "collectionType",
+  "collectionName": "exportloans",
+  "info": {
+    "singularName": "exportloan",
+    "pluralName": "exportloans",
+    "displayName": "Exportloan",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "ProductName": {
+      "type": "string"
+    },
+    "Model": {
+      "type": "string"
+    },
+    "DVT": {
+      "type": "string"
+    },
+    "TypeKho": {
+      "type": "string"
+    },
+    "totalexport": {
+      "type": "integer"
+    },
+    "SerialNumber": {
+      "type": "string"
+    },
+    "Ticket": {
+      "type": "string"
+    },
+    "NameExportLoan": {
+      "type": "string"
+    },
+    "Status": {
+      "type": "string"
+    },
+    "Check": {
+      "type": "boolean",
+      "default": false
+    },
+    "BrandName": {
+      "type": "string"
+    },
+    "Votes": {
+      "type": "string"
+    },
+    "Type": {
+      "type": "string"
+    }
+  }
+}

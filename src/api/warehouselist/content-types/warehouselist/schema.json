@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "warehouselists",
+  "info": {
+    "singularName": "warehouselist",
+    "pluralName": "warehouselists",
+    "displayName": "Warehouselist"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "NameKho": {
+      "type": "string"
+    },
+    "TypeKho": {
+      "type": "string"
+    },
+    "Address": {
+      "type": "text"
+    },
+    "DescriptionKho": {
+      "type": "text"
+    }
+  }
+}

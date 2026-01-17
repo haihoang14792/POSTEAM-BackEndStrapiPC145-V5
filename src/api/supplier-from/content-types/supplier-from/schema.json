@@ -1,0 +1,94 @@
+{
+  "kind": "collectionType",
+  "collectionName": "supplier_froms",
+  "info": {
+    "singularName": "supplier-from",
+    "pluralName": "supplier-froms",
+    "displayName": "SupplierFrom",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "ProductName": {
+      "type": "string"
+    },
+    "Purchuser": {
+      "type": "string"
+    },
+    "Date": {
+      "type": "date"
+    },
+    "DVT": {
+      "type": "string"
+    },
+    "Qty": {
+      "type": "integer"
+    },
+    "UnitPrice": {
+      "type": "decimal"
+    },
+    "Vat": {
+      "type": "decimal"
+    },
+    "TotalAmount": {
+      "type": "decimal"
+    },
+    "AmountSupplier": {
+      "type": "decimal"
+    },
+    "Currency": {
+      "type": "string"
+    },
+    "InvoiceNumber": {
+      "type": "string"
+    },
+    "InvoiceDate": {
+      "type": "date"
+    },
+    "NameNCC": {
+      "type": "string"
+    },
+    "Status": {
+      "type": "string"
+    },
+    "Note": {
+      "type": "text"
+    },
+    "ShippingAddress": {
+      "type": "string"
+    },
+    "NameCreate": {
+      "type": "string"
+    },
+    "Ticket": {
+      "type": "string"
+    },
+    "SerialNumber": {
+      "type": "text"
+    },
+    "isProductSent": {
+      "type": "boolean"
+    },
+    "Model": {
+      "type": "string"
+    },
+    "BrandName": {
+      "type": "string"
+    },
+    "Type": {
+      "type": "string"
+    },
+    "Customer": {
+      "type": "string"
+    },
+    "StoreID": {
+      "type": "string"
+    },
+    "VatRate": {
+      "type": "integer"
+    }
+  }
+}

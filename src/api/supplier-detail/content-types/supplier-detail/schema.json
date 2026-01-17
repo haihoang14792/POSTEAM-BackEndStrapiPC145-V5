@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "supplier_details",
+  "info": {
+    "singularName": "supplier-detail",
+    "pluralName": "supplier-details",
+    "displayName": "SupplierDetail",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "ProductName": {
+      "type": "string"
+    },
+    "SerialNumber": {
+      "type": "text"
+    },
+    "InvoiceDate": {
+      "type": "date"
+    },
+    "Warranty": {
+      "type": "integer"
+    },
+    "Status": {
+      "type": "string"
+    },
+    "Ticket": {
+      "type": "string"
+    },
+    "Qty": {
+      "type": "integer"
+    },
+    "Model": {
+      "type": "string"
+    },
+    "BrandName": {
+      "type": "string"
+    },
+    "Type": {
+      "type": "string"
+    },
+    "DVT": {
+      "type": "string"
+    }
+  }
+}

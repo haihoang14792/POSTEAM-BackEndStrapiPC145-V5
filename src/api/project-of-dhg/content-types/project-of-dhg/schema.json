@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "project_of_dhgs",
+  "info": {
+    "singularName": "project-of-dhg",
+    "pluralName": "project-of-dhgs",
+    "displayName": "Project-of-DHG",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Customer": {
+      "type": "string"
+    },
+    "StoreID": {
+      "type": "string"
+    },
+    "Address": {
+      "type": "string"
+    },
+    "Detail": {
+      "type": "text"
+    },
+    "Status": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    },
+    "Person": {
+      "type": "string"
+    },
+    "Person2nd": {
+      "type": "string"
+    },
+    "Note": {
+      "type": "text"
+    }
+  }
+}

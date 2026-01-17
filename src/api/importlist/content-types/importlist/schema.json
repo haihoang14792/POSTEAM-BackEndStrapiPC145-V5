@@ -1,0 +1,59 @@
+{
+  "kind": "collectionType",
+  "collectionName": "importlists",
+  "info": {
+    "singularName": "importlist",
+    "pluralName": "importlists",
+    "displayName": "Importlist",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "ProductName": {
+      "type": "string"
+    },
+    "Model": {
+      "type": "string"
+    },
+    "DVT": {
+      "type": "string"
+    },
+    "totalimport": {
+      "type": "integer"
+    },
+    "TypeKho": {
+      "type": "string"
+    },
+    "Ticket": {
+      "type": "string"
+    },
+    "SerialNumber": {
+      "type": "text"
+    },
+    "NameImport": {
+      "type": "string"
+    },
+    "Check": {
+      "type": "boolean",
+      "default": false
+    },
+    "BrandName": {
+      "type": "string"
+    },
+    "Type": {
+      "type": "string"
+    },
+    "Status": {
+      "type": "string"
+    },
+    "Note": {
+      "type": "text"
+    },
+    "totalimportNCC": {
+      "type": "integer"
+    }
+  }
+}

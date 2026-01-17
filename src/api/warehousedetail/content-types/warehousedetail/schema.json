@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "warehousedetails",
+  "info": {
+    "singularName": "warehousedetail",
+    "pluralName": "warehousedetails",
+    "displayName": "Warehousedetail",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "ProductName": {
+      "type": "string"
+    },
+    "Model": {
+      "type": "string"
+    },
+    "DVT": {
+      "type": "string"
+    },
+    "inventoryDK": {
+      "type": "integer"
+    },
+    "totalNTK": {
+      "type": "integer"
+    },
+    "totalXTK": {
+      "type": "integer"
+    },
+    "inventoryCK": {
+      "type": "integer"
+    },
+    "DHG": {
+      "type": "integer"
+    },
+    "POS": {
+      "type": "integer"
+    },
+    "POSHN": {
+      "type": "integer"
+    },
+    "BrandName": {
+      "type": "string"
+    },
+    "Type": {
+      "type": "string"
+    },
+    "closedMonth": {
+      "type": "integer"
+    }
+  }
+}

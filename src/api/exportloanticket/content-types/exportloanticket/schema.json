@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "exportloantickets",
+  "info": {
+    "singularName": "exportloanticket",
+    "pluralName": "exportloantickets",
+    "displayName": "Exportloanticket",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Ticket": {
+      "type": "string"
+    },
+    "Customer": {
+      "type": "string"
+    },
+    "Store": {
+      "type": "string"
+    },
+    "Person": {
+      "type": "string"
+    },
+    "Status": {
+      "type": "string"
+    },
+    "Votes": {
+      "type": "string"
+    },
+    "DeliveryAddress": {
+      "type": "string"
+    },
+    "PersonInvoice": {
+      "type": "string"
+    },
+    "InvoiceNumber": {
+      "type": "string"
+    },
+    "Note": {
+      "type": "text"
+    },
+    "PersonApprove": {
+      "type": "string"
+    },
+    "PersonConfirm": {
+      "type": "string"
+    }
+  }
+}
